@@ -1,0 +1,11 @@
+firstName,lastName,email,company,position,salary
+Jan,Kowalski,jan.kowalski@example.com,Acme,PROGRAMISTA,8000
+Anna,Nowak,anna.nowak@example.com,Acme,MANAGER,12000
+Piotr,Zieliński,piotr.zielinski@example.com,Globex,TESTER,4000
+Ewa,Wiśniewska,ewa.wisniewska@example.com,Innotech,ANALITYK,7500
+Tomasz,Wójcik,tomasz.wojcik@example.com,Globex,DEVOPS,9500
+# Pusta linia poniżej jest ignorowana
+
+Zła,Linia,za,mało,kolumn
+Magda,Król,magda.krol@example.com,Acme,NIEISTNIEJACE,7000
+Kamil,Nowicki,kamil.nowicki@example.com,Innotech,HR,-1000
